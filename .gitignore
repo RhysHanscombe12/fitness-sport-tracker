@@ -1,0 +1,5 @@
+# Personal data exports from the app
+fitness-sport-tracker-*.json
+fitness-sport-tracker-*.xlsx
+*.csv
+.DS_Store
